@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.auto_post_entity_to_feed() FROM PUBLIC, anon, authenticated;

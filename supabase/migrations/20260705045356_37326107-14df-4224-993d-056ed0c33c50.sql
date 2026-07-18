@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.sync_profile_roles_from_user_roles() FROM PUBLIC, anon, authenticated;

@@ -1,0 +1,1 @@
+ALTER TABLE public.og_members ADD COLUMN IF NOT EXISTS ai_content jsonb;

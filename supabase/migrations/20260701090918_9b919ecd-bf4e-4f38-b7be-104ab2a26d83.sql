@@ -1,0 +1,2 @@
+DROP POLICY IF EXISTS "anyone can subscribe" ON public.early_access_signups;
+CREATE POLICY "anyone can subscribe" ON public.early_access_signups FOR INSERT TO anon, authenticated WITH CHECK (email ~* '^[^@\s]+@[^@\s]+\.[^@\s]+$' AND length(email) <= 255);

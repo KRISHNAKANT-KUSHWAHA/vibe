@@ -1,0 +1,1 @@
+update public.og_members set show_on_wall = true where og_number = 21 and show_on_wall = false;

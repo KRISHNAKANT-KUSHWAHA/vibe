@@ -1,0 +1,1 @@
+ALTER VIEW public.og_spots_remaining SET (security_invoker = true);

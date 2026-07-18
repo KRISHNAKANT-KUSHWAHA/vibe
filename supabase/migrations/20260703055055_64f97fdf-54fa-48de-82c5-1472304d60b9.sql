@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "User writes review" ON public.reviews;

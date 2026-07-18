@@ -1,0 +1,62 @@
+/* Stream Chat React — cream/coral theme override to match VibeCoder */
+@import "stream-chat-react/dist/css/index.css";
+
+.str-chat {
+  --str-chat__primary-color: #E8623A;
+  --str-chat__active-primary-color: #C24E2C;
+  --str-chat__surface-color: #FAF6F1;
+  --str-chat__secondary-surface-color: #FFFFFF;
+  --str-chat__background-color: #FAF6F1;
+  --str-chat__secondary-background-color: #FFFFFF;
+  --str-chat__border-radius-circle: 999px;
+  --str-chat__border-radius-md: 10px;
+  --str-chat__font-family: "Bricolage Grotesque", Inter, ui-sans-serif, system-ui, sans-serif;
+  --str-chat__message-bubble-color: #0F0F0F;
+  --str-chat__own-message-bubble-color: #FFFFFF;
+  --str-chat__own-message-bubble-background-color: #E8623A;
+  --str-chat__message-bubble-background-color: #FFFFFF;
+  --str-chat__deleted-message-color: #6B6B6B;
+  --str-chat__text-color: #0F0F0F;
+  --str-chat__text-low-emphasis-color: #6B6B6B;
+}
+
+.str-chat__channel,
+.str-chat__channel-list,
+.str-chat__thread {
+  background: #FAF6F1;
+}
+
+.str-chat__container {
+  border: 1.5px solid #0F0F0F;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 4px 4px 0 0 #0F0F0F;
+}
+
+.str-chat__message-input,
+.str-chat__channel-header,
+.str-chat__list {
+  background: #FAF6F1;
+}
+
+.str-chat__message-input .str-chat__message-textarea-container {
+  border: 1.5px solid #0F0F0F !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+}
+
+.str-chat__send-button {
+  background: #E8623A !important;
+  border: 1.5px solid #0F0F0F !important;
+  box-shadow: 2px 2px 0 0 #0F0F0F !important;
+  color: #fff !important;
+}
+
+.str-chat__channel-preview-messenger--active,
+.str-chat__channel-preview-messenger:hover {
+  background: #FFE9DC !important;
+}
+
+.str-chat__avatar {
+  border: 1.5px solid #0F0F0F;
+}

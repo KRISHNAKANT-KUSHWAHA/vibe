@@ -1,0 +1,1 @@
+CREATE POLICY og_wall_read_authenticated ON public.og_members FOR SELECT TO authenticated USING (show_on_wall = true);
